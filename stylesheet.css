@@ -1,0 +1,11 @@
+.bilder-container {
+    display: flex;
+    gap: 20px;           /* px ergänzt */
+    align-items: center;
+}
+
+.bilder-container img {
+    width: 200px;        /* Bilder gleich breit */
+    height: auto;        /* Proportionen bleiben */
+    object-fit: cover;   /* verhindert Verzerrung */
+}
